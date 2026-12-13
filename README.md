@@ -27,7 +27,7 @@ An end-to-end data analytics project focused on identifying the key drivers behi
 ```text
 │── Churn_clean_project.csv              # Raw dataset (CSV format for direct GitHub preview)
 │── customer_churn_cleaned.xlsx          # Cleaned workbook & reference sheets
-│── Churn_clean_Projet.py                # Python script/notebook for cleaning & exploration
+│── Churn_DataSet_Project.py                # Python script/notebook for cleaning & exploration
 │── churn_analysis_queries.sql           # MySQL queries for KPIs & customer segmentation
 │── Churn DataSet Analysis Project.pbit  # Interactive Power BI report file.
 ├── images/
