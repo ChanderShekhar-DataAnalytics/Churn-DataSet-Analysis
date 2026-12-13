@@ -25,13 +25,13 @@ An end-to-end data analytics project focused on identifying the key drivers behi
 
 ## 📂 Repository Structure
 ```text
-│── Churn_clean_project.csv        # Raw dataset (CSV format for direct GitHub preview)
-│── customer_churn_cleaned.xlsx    # Cleaned workbook & reference sheets
-│── Churn_clean_Projet.py          # Python script/notebook for cleaning & exploration
-│── churn_analysis_queries.sql     # MySQL queries for KPIs & customer segmentation
-│── customer_churn_dashboard.pbix  # Interactive Power BI report file
+│── Churn_clean_project.csv              # Raw dataset (CSV format for direct GitHub preview)
+│── customer_churn_cleaned.xlsx          # Cleaned workbook & reference sheets
+│── Churn_clean_Projet.py                # Python script/notebook for cleaning & exploration
+│── churn_analysis_queries.sql           # MySQL queries for KPIs & customer segmentation
+│── Churn DataSet Analysis Project.pbit  # Interactive Power BI report file.
 ├── images/
-│   └── dashboard_overview.png        # High-resolution screenshot of Power BI dashboard
+│   └── Churn DataSet Analysis dashboard.png        # High-resolution screenshot of Power BI dashboard
 └── README.md
 ```
 
@@ -53,9 +53,8 @@ An end-to-end data analytics project focused on identifying the key drivers behi
 ---
 
 ## 📸 Power BI Dashboard Preview
-*(Upload your dashboard screenshot into the `images/` folder so recruiters can view it directly)*
 
-![Customer Churn Power BI Dashboard](Churn DataSet Analytics dashboard.png)
+![image alt](https://github.com/ChanderShekhar-DataAnalytics/Churn-DataSet-Analysis/blob/e197c35a99aad6e99b67a02cd63aede744b319ec/image/Churn%20DataSet%20Analytics%20dashboard.png)
 
 ---
 
